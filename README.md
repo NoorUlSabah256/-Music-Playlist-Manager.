@@ -19,7 +19,7 @@ The main purpose of this project is to demonstrate the practical implementation 
 | Name | Registration Number |
 |---|---|
 | Noor ul Aain | SP25-BED-074 |
-| Noor ul Sabah | SP25-BED-074 |
+| Noor ul Sabah | SP25-BED-075 |
 
 
 ## 4. Technologies Used
