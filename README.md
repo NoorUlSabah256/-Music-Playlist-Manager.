@@ -127,52 +127,14 @@ The application provides the following functionalities:
 16. Sort songs using different sorting algorithms.
 17. Manage multiple playlists.
 
-## 8. How to Run the Project
-
-### Requirements
-
-- A C++ compiler that supports C++11.
-- The project source file: `main.cpp`.
-
-### Using a C++ Compiler
-
-1. Download or clone the GitHub repository.
-2. Open the project folder.
-3. Compile the source file using:
-
-```bash
-g++ -std=c++11 main.cpp -o MusicPlaylistManager
-```
-
-4. Run the program.
-
-**Windows:**
-
-```bash
-MusicPlaylistManager.exe
-```
-
-**Linux/macOS:**
-
-```bash
-./MusicPlaylistManager
-```
-
-### Using Programiz Online Compiler
-
-1. Open https://www.programiz.com/cpp-programming/online-compiler/
-2. Copy the source code from `main.cpp`.
-3. Paste it into the online compiler.
-4. Click Run.
-
-## 9. Project Limitations
+## 8. Project Limitations
 
 - The application uses a command-line interface rather than a graphical interface.
 - It manages song information but does not play actual audio files.
 - Song and playlist information is not permanently saved after the program terminates.
 - The application is designed primarily for demonstrating data structures and algorithms.
 
-## 10. Future Enhancements
+## 9. Future Enhancements
 
 The project can be improved in the future by adding:
 
@@ -182,7 +144,7 @@ The project can be improved in the future by adding:
 - User accounts and personalized playlists.
 - More advanced playlist recommendations.
 
-## 11. Learning Outcomes
+## 10. Learning Outcomes
 
 Through this project, we gained practical experience in:
 
@@ -193,14 +155,14 @@ Through this project, we gained practical experience in:
 - Developing a menu-driven C++ program.
 - Solving practical problems through programming.
 
-## 12. Repository Contents
+## 11. Repository Contents
 
 The GitHub repository contains:
 
 - `main.cpp` — Complete C++ source code.
 - `README.md` — Project overview, objectives, data structures, algorithms, features, and execution instructions.
 
-## 13. Conclusion
+## 12. Conclusion
 
 The Music Playlist Manager demonstrates how fundamental data structures and algorithms can be applied to develop a practical music management application. It combines different data structures to perform operations such as managing songs, creating playlists, navigating between songs, maintaining playback history, and searching and sorting music.
 
